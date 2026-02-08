@@ -1,6 +1,6 @@
 # seednerd
 
-A program that pilots a Luanti bot using Twitch chat. Chatters can enter commands like `!walk forward`, `!turn right`, `!punch`, `!jump left`, etc.
+A program that pilots a [Luanti](https://www.luanti.org/) bot using Twitch chat. Chatters can enter commands like `!walk forward`, `!turn right`, `!punch`, `!jump left`, etc.
 
 ## Dependencies
 
