@@ -1,5 +1,7 @@
 # seednerd
 
+A program that pilots a Luanti bot using Twitch chat. Chatters can enter commands like `!walk forward`, `!turn right`, `!punch`, `!jump left`, etc.
+
 ## Dependencies
 
 X11. (Not wayland.) Forget about running on Wayland. This program is meant to run 24/7 fullscreen, start/stop several programs and Wayland Pipewire(?) security *will* intrrupt that. MX Linux tested and recommended. Single monitor, 1920x1080. An old laptop is perfect for this.
